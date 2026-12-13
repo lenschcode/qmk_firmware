@@ -28,3 +28,6 @@
 [submodule "keyboards/bastardkb/charybdis/3x5/keymaps/chourrage/combos"]
 	path = keyboards/bastardkb/charybdis/3x5/keymaps/chourrage/combos
 	url = git@github.com:lenschcode/combos.git
+[submodule "keyboards/id75"]
+	path = keyboards/id75
+	url = git@github.com:lenschcode/id75.git
