@@ -84,6 +84,18 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
                          _______, _______, _______,    _______, _______
   //                   ╰───────────────────────────╯ ╰──────────────────╯
   ),
+
+  [_GAME] = LAYOUT_charybdis_3x5(
+  // ╭─────────────────────────────────────────────╮ ╭─────────────────────────────────────────────╮
+          KC_ESC,  KC_Q,    KC_W,    KC_E,    KC_R,       KC_J,    KC_L,    KC_U,    KC_Y, KC_SCLN,
+  // ├─────────────────────────────────────────────┤  ├─────────────────────────────────────────────┤
+          KC_LSFT, KC_A,    KC_S,    KC_D,    KC_F,       KC_M,    KC_N,    KC_E,    KC_I,   KC_O,
+  // ├─────────────────────────────────────────────┤  ├─────────────────────────────────────────────┤
+          KC_LCTL, KC_Y,    KC_X,    KC_C,    KC_V,       KC_K,    KC_H, KC_COMM,  KC_DOT, KC_SLSH,
+  // ╰─────────────────────────────────────────────┤  ├─────────────────────────────────────────────╯
+                           KC_TAB, KC_SPC, ESC_LAY,    TO(_COLEMAK), TO(_COLEMAK)
+  //                   ╰───────────────────────────╯ ╰──────────────────╯
+  )
 };
 // clang-format on
 
@@ -102,4 +114,4 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 // };
 // #endif
 
-extern const uint16_t PROGMEM encoder_map[4][1][2];
+extern const uint16_t PROGMEM encoder_map[5][1][2];

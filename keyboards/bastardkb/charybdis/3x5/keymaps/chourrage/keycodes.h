@@ -1,10 +1,12 @@
 #pragma once
+#include QMK_KEYBOARD_H
 
 enum charybdis_keymap_layers {
     _COLEMAK = 0,
     _NUMNAV,
     _SYMBOLS,
-    _FUNC
+    _FUNC,
+    _GAME
 };
 
 #define SPC_LAY LT(_NUMNAV, KC_SPC)
@@ -13,6 +15,7 @@ enum charybdis_keymap_layers {
 #define OS_SHFT OSM(MOD_LSFT)
 
 #define MOD_LCMD MOD_LGUI
+#define MOD_RCMD MOD_RGUI
 #define MOD_LOPT MOD_LALT
 #define MOD_ROPT MOD_RALT
 

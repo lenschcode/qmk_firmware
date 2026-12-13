@@ -30,6 +30,11 @@
 #define COMBO_TERM 30
 #define COMBO_TERM_PER_COMBO
 
+/* Trackball */
+#undef ROTATIONAL_TRANSFORM_ANGLE
+#define ROTATIONAL_TRANSFORM_ANGLE 25
+#define CHARYBDIS_MINIMUM_DEFAULT_DPI 800
+
 // startup connection error fix
 #define SPLIT_WATCHDOG_ENABLE
 
@@ -38,6 +43,15 @@
 #define BOOTMAGIC_LITE_COLUMN 0
 #define BOOTMAGIC_LITE_ROW_RIGHT 0
 #define BOOTMAGIC_LITE_COLUMN_RIGHT 9
+
+/* encoder */
+#define ENCODERS_PAD_A { B9 }
+#define ENCODERS_PAD_B { B5 }
+#define ENCODER_RESOLUTIONS { 4 }
+#define ENCODERS_PAD_A_RIGHT {}
+#define ENCODERS_PAD_B_RIGHT {}
+#define ENCODER_RESOLUTIONS_RIGHT {}
+// #define ENCODER_DIRECTION_FLIP
 
 /* RGB Matrix. */
 #ifdef RGB_MATRIX_ENABLE
